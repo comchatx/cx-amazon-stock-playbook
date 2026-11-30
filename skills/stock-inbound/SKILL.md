@@ -15,7 +15,7 @@ Amazon states receiving windows as stages, not one total, in Dominic_Amazon's *F
 `CLOSED` is not proof of full receipt: Amazon also closes a shipment open past a set number of days, stated for the US on sell.amazon.com *How to track FBA shipments* (I8).
 Only the v0 item reads give `QuantityReceived` per shipment; otherwise receipts are in the Inventory Ledger and the Inbound Performance report (I3, I14).
 For US FBA, an Amazon moderator's 2026 post gives the claim window for units missing from an inbound shipment, not its start; where each part is read: references/shortages.md (I21).
-Amazon reimburses at manufacturing cost and may refuse where labels did not tie units to the shipment; the claim itself is outside this pack (I22, I23).
+Amazon may refuse reimbursement where labels did not tie units to the shipment; the claim itself is outside this pack (I22, I23).
 
 ## Writes
 

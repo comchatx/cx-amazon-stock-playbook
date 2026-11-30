@@ -42,7 +42,7 @@
 - Hazmat, recalled inventory, face masks, jewellery and expired, defective or warehouse-damaged items are not eligible for FBA Liquidations (S20).
 - Finances v0 carries `FBALiquidationEvent` (proceeds and fee, by original removal order id), "used only in the US marketplace" (S22).
 - Finances v0 carries `RemovalShipmentEvent` with transaction type `WHOLESALE_LIQUIDATION` (S22).
-- `listFinancialEvents` needs Finance and Accounting (S22).
+- `listFinancialEvents` needs Finance and Accounting, or Amazon Fulfillment in NA and FE only (S22).
 - Whether liquidation orders appear in the removal detail report, and where proceeds show outside the US, was read in Amazon's documents and not yet seen on a live store (S22).
 
 ## Liquidations and Donations by default: where Amazon contradicts itself
