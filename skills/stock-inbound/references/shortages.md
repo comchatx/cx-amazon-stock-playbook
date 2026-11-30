@@ -21,4 +21,4 @@
 - Removal claims are filed manually within their own windows (I22).
 - The outcome of a reimbursement is in `GET_FBA_REIMBURSEMENTS_DATA` (Amazon Fulfillment or Pricing), whose `case-id` names the case (I22).
 - Amazon may refuse reimbursement where it determines units were not in the shipment, including when box or unit labels did not tie them to it, by a moderator's reply of 2025-12 (I23).
-- The claim itself is outside this pack, which states the unit movements and the dated rule (I22).
+- The claim itself is outside this pack, which states the unit movements (I22).
