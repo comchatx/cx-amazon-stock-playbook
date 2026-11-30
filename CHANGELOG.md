@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+- What a reimbursement is worth is in the claims playbook's `claim-value` skill.
+- Corrected: the UK's warehouse-lost claims, the stores of the 2024-08-06 post, the window the AWD terms apply, and the roles of `listFinancialEvents`.
+
 ## 0.1.4
 
 - The tile's mark on the Plugins page is the signed drawing.
