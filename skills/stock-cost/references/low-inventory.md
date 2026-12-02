@@ -6,6 +6,7 @@
 
 - The low-inventory-level fee is a per-unit surcharge on the fulfilment fee of units shipped; it is not charged on stock held, and a product that ships nothing pays none (C11).
 - It exists in the US, Canada, Pan-EU and Japan (C11).
+- Amazon gives its reason as low inventory relative to unit sales, which "inhibits our ability to distribute products across our network, degrading delivery speeds and increasing our shipping costs", in Canada's News post of 2023-12-05 (C11).
 - It began in the US on 2024-04-01, with the first month credited as a transition (C11).
 - Whether the fee applied to a SKU this week is in `GET_FBA_INVENTORY_PLANNING_DATA` (`Low-Inventory-Level fee applied in current week?`, `Exempted from Low-Inventory-Level fee?`), which Amazon Fulfillment opens (C11, C39).
 - No report type carries the per-unit amount; the charge arrives in Finances (C11, C36).

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- The low-inventory-level fee's reason in Amazon's words: low inventory relative to unit sales degrades delivery speeds and raises Amazon's shipping costs.
+
 ## 0.1.5
 
 - What a reimbursement is worth is in the claims playbook's `claim-value` skill.
