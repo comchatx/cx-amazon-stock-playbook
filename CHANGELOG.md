@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- `comchatx.builds` no longer lists `@comchatx/cx-amazon-finance-playbook`, `cx-amazon-seller`: nothing in the package uses them.
+
 ## 0.1.6
 
 - The low-inventory-level fee's reason in Amazon's words: low inventory relative to unit sales degrades delivery speeds and raises Amazon's shipping costs.
