@@ -61,7 +61,7 @@ it("each template's English description, Chinese words and seller's message are 
     expect(comchatx.prompts[name], name).toEqual({ zh: words.zh });
     const text = readFileSync(join(ROOT, "prompts", `${name}.md`), "utf8");
     expect(JSON.parse(text.match(/^description: (".*")$/m)![1]!), name).toBe(words.en);
-    expect(text.split("\n---\n")[1], name).toBe(`${words.body} $@\n`);
+    expect(text.split("\n---\n")[1], name).toBe(`${words.body} $@\n\n${words.reads}\n`);
   }
 });
 

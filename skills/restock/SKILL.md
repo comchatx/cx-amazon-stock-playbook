@@ -3,8 +3,6 @@ name: restock
 description: "When more of a seller's Amazon FBA stock must land and how much: Amazon's Restock and planning reports and what moves them, the Restock settings and limits only Seller Central shows, lead time and its stages, the bounds Amazon sets on a plan, and the forecast and cover methods sellers, tools and research use, each as a choice. For any question about reordering, days of supply, a recommended ship-in quantity or date, or how long until new stock is sellable."
 ---
 
-Ids in brackets are positions in ../../research/README.md.
-
 ## Amazon's two recommendations
 
 - The Restock report carries per-SKU days of supply, an `Alert`, a recommended quantity and ship date, in every store but India, on the Pricing or Amazon Fulfillment role (R1).
