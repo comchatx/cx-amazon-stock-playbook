@@ -77,3 +77,13 @@ it("the Plugins page's field gives every skill its signed words in both language
 it("each README is the signed Overview, whole", () => {
   for (const [file, text] of Object.entries(OVERVIEW)) expect(readFileSync(join(ROOT, file), "utf8"), file).toBe(text);
 });
+
+it("points report work at the amazon_sp_api_report tool where each skill names how a report is asked for", () => {
+  const pointer = "A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.";
+  const places = ["restock", "stock-out", "stock-position", "stuck-stock", "stock-inbound", "fbm-and-channels"].map((skill) => join("skills", skill, "SKILL.md")).concat(join("skills", "stock-cost", "references", "reads.md"));
+  for (const place of places) {
+    const text = readFileSync(join(ROOT, place), "utf8");
+    expect(text, place).toContain(pointer);
+    expect(text, place).not.toContain("How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.");
+  }
+});

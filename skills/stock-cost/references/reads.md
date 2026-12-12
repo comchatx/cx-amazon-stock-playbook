@@ -1,6 +1,6 @@
 # Where each charge is read, and what no read gives
 
-- How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.
+- A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.
 - The reads-and-roles map for the whole pack: ../stock-position/SKILL.md and its references.
 
 ## Rates

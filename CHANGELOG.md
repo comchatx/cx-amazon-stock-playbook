@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9
+
+- Six skills and the stock-cost reads reference name the `amazon_sp_api_report` tool as the way a report is got, then point to the amazon-sp-api skill and its references/door.md for how a call is made and what the tool does.
+
 ## 0.1.8
 
 - Each template, after the seller's words, names the skill's reference files where the reports and calls it needs are listed; the template names no report itself. The sentence the seller sees and each template's `description` are unchanged.

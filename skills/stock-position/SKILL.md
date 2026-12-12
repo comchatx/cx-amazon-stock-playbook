@@ -34,7 +34,7 @@ AWD quantities need the Amazon Warehousing and Distribution role, which the five
 A near real-time FBA report is remade at most every 30 minutes, a daily one every four hours (W20).
 The planning report states no update frequency and carries three dates per row (W23).
 
-How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.
+A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.
 
 ## References
 

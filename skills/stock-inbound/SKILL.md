@@ -32,7 +32,7 @@ Late arrivals are received without a guarantee of Prime in time (I25).
 ## Roles
 
 Every Fulfillment Inbound operation needs Amazon Fulfillment; AWD inbound needs Amazon Warehousing and Distribution, which the five do not open (I1, W38).
-How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.
+A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.
 
 ## References
 

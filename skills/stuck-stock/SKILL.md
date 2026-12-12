@@ -28,7 +28,7 @@ description: "A seller's Amazon FBA stock that is not selling or cannot sell: st
 - A liquidation order cannot be cancelled and stops storage and the aged surcharge at submission (S19, C2).
 - Amazon's 2025-08-22 notice enrols unconfigured US and Canadian sellers in Liquidations from 2025-09-30, while a mirrored "corrected" text says US only (S21).
 
-How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.
+A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.
 
 ## References
 
