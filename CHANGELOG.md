@@ -2,7 +2,7 @@
 
 ## 0.1.8
 
-- Each template, after the seller's words, names the skill's reference files that hold its reads and the reports and calls it needs, each listed in those files. The sentence the seller sees and each template's `description` are unchanged.
+- Each template, after the seller's words, names the skill's reference files where the reports and calls it needs are listed; the template names no report itself. The sentence the seller sees and each template's `description` are unchanged.
 - The restock skill and four of its references no longer point to `research/README.md`, which the package does not ship; the both-offers reference loses its line pointing there, its two lines before it already stating what the studies found.
 
 ## 0.1.7

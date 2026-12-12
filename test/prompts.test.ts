@@ -33,16 +33,16 @@ it("each template's body is its description word for word, then the seller's own
   }
 });
 
-it("each read a template names is in a reference file it names, of the skill it names, and each file is shipped", () => {
+it("each template names the skill's reference files where its reads are listed, each one shipped, and names no report itself", () => {
   for (const [name, { reads }] of Object.entries(PROMPT_WORDS)) {
     const skill = /the `([\w-]+)` skill's/.exec(reads)?.[1];
     const files = [...reads.matchAll(/`(references\/[\w-]+\.md)`/g)].map((match) => match[1]!);
     expect(skill, name).toBeDefined();
     expect(files.length, name).toBeGreaterThan(0);
-    const text = files.map((file) => readFileSync(join(ROOT, "skills", skill!, file), "utf8")).join("\n");
-    const named = [...reads.matchAll(/`([A-Za-z_]+)`/g)].map((match) => match[1]!).filter((one) => one !== skill);
-    expect(named.length, name).toBeGreaterThan(0);
-    for (const one of named) expect(text, `${name}: ${one}`).toContain(one);
+    const listed = files.map((file) => readFileSync(join(ROOT, "skills", skill!, file), "utf8")).join("\n");
+    expect(listed, name).toMatch(/GET_[A-Z_]+|getInventorySummaries|listTransactions/);
+    const text = readFileSync(join(ROOT, "prompts", `${name}.md`), "utf8");
+    expect(text, name).not.toMatch(/GET_[A-Z_]+|getInventorySummaries|listTransactions|Data Kiosk/);
   }
 });
 
