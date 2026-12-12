@@ -20,4 +20,3 @@
 
 - In data from 2015-era Amazon read without a Prime account, FBA carried a relative importance of 0.02 in predicting the Buy Box winner, far below price at 0.36 and 0.33 (Chen, Mislove and Wilson, WWW 2016) (F32).
 - In later data across several countries, an FBM offer from an otherwise perfect seller was penalised against Amazon Retail by the equivalent of a price increase several times the size of that for the same seller's FBA offer (Raval, "Steering in One Click", 2023-12-31) (F32).
-- The studies' own figures: research/README.md (F32).

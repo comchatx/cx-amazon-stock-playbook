@@ -17,7 +17,7 @@ It is text only: no script, no extension, no dependency. Its changes are in [CHA
 | `skills/stock-inbound` | Stock on its way as a position: when it becomes sellable, receiving and shortfalls, the writes' charges and what they fix in place | I |
 | `skills/stuck-stock` | Stranded, excess, aged and unsellable stock, and every way out with what it makes permanent | S |
 | `skills/fbm-and-channels` | Seller-fulfilled quantity, an item with both offers, Multi-Channel Fulfillment, stock outside Amazon | F |
-| `prompts/*.md` | `/stock-position`, `/restock-plan`, `/stock-cost`, `/stuck-stock`, `/stockout-review`: each hands the seller's words to cx | |
+| `prompts/*.md` | `/stock-position`, `/restock-plan`, `/stock-cost`, `/stuck-stock`, `/stockout-review`: each hands the seller's words to cx, then names the reference files where the reports and calls it needs are listed | |
 
 Each template's `description:` is one English sentence; its Chinese is `comchatx.prompts.<name>.zh` in `package.json`, beside each skill's words in `comchatx.skills`, as the Plugins page reads them.
 

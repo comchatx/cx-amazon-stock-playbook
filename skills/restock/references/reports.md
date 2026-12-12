@@ -1,7 +1,5 @@
 # Amazon's two recommendation reports
 
-Ids in brackets are positions in ../../../research/README.md.
-
 ## The Restock report
 
 - `GET_RESTOCK_INVENTORY_RECOMMENDATIONS_REPORT` "Provides recommendations on products to restock, suggested order quantities, and reorder dates. Content updated in near real-time" (R1).

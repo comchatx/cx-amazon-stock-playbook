@@ -1,6 +1,6 @@
 {
   "name": "@comchatx/cx-amazon-stock-playbook",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Shows where your Amazon stock is, and when to restock.",
   "license": "MIT",
   "author": "ComChatX",

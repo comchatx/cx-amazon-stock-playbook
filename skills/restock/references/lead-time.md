@@ -1,7 +1,5 @@
 # Lead time and its stages
 
-Ids in brackets are positions in ../../../research/README.md.
-
 ## Receiving at Amazon
 
 - Amazon's stated receiving windows, posted 2024-08-08, are stages and not a total: scheduled delivery to Checked in, Checked in to Receiving, and received to available for immediate shipping (R15).

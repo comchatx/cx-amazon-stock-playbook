@@ -1,7 +1,5 @@
 # Restock settings and the bounds Amazon sets
 
-Ids in brackets are positions in ../../../research/README.md.
-
 ## The seller's Restock settings
 
 - A seller can key lead time, minimum order quantity, replenishment frequency and case pack quantity per SKU in Seller Central to personalise the recommendation, as News_Amazon UK (2024-05-13) and AU (2024-09-24) state (R5).

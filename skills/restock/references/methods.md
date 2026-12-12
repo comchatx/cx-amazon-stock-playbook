@@ -1,6 +1,5 @@
 # Forecast and cover methods
 
-Ids in brackets are positions in ../../../research/README.md.
 Each method below is one a seller, a tool or a study uses; the seller's choice of window, cover and service target changes the quantity and date it gives (R18, R29, R30).
 
 ## Ordered against shipped units
