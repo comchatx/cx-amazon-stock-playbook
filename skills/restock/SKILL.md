@@ -30,7 +30,7 @@ description: "When more of a seller's Amazon FBA stock must land and how much: A
 - Paid tools share one shape, (lead time + target days) × daily sales − stock held and inbound, differing in every term (R18).
 - Reorder point, service level, review period and intermittent-demand forecasts are each one choice among several (R29, R31, R32).
 
-How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.
+A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.
 
 ## References
 

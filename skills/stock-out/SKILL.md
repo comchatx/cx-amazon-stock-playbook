@@ -33,7 +33,7 @@ description: "When a seller's Amazon offer runs out of stock: what out of stock 
 - Amazon's open `stockout-prevention` skill counts fulfillable units only and bands cover at 7 and 21 days (T2).
 - "14 days" on Amazon's pages is an FBM Restock eligibility criterion and a low-inventory-level fee band, not an FBA stock-out rule (T1).
 
-How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.
+A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.
 
 ## References
 

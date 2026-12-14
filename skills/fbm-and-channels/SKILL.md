@@ -28,7 +28,7 @@ description: "A seller's stock outside FBA's own counts: the seller-fulfilled (F
 - Multi-Location Inventory's Supply Sources API needs Selling Partner Insights, and the External Fulfillment Inventory API Direct-to-Consumer Shipping; the five roles open neither (F16, F29).
 - Order handling capacity and Amazon's minimum for it are in Seller Central only (F14).
 
-How a call is made and a report is asked for and landed: the amazon-sp-api skill's references/door.md.
+A report is got with the `amazon_sp_api_report` tool; how a call is made and what the tool does: the amazon-sp-api skill and its references/door.md.
 FBA's own stock states: ../stock-position/SKILL.md.
 
 ## References
