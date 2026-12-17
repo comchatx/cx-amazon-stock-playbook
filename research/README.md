@@ -74,7 +74,7 @@ Each lives in one skill and is linked from the others.
 
 ### Templates for 试一试
 
-Five, in `prompts/`, each one line in a seller's voice; drafts until the `copy` seat writes them and Jack signs: `/stock-position`, `/restock-plan`, `/stock-cost`, `/stuck-stock`, `/stockout-review`.
+Five, in `prompts/`, each one line in a seller's voice; drafts until the `copy` seat writes them and they are signed: `/stock-position`, `/restock-plan`, `/stock-cost`, `/stuck-stock`, `/stockout-review`.
 
 ### Packages named
 
@@ -580,11 +580,11 @@ Each names the position it bears on and the one read that would settle it. All r
 34. Does `GET_REMOTE_FULFILLMENT_ELIGIBILITY` cover Brazil, and how do local stock in Canada or Mexico and Remote Fulfillment stock take turns in 2026? (G9, G10) The report and the inventory reads on a unified account.
 35. Is there a current numeric IPI threshold on the dashboard, and which pages offer a download (Capacity Monitor, Inventory Performance, Restock settings, Manage Your Manufacturing Cost)? (Q1, C28) The seller's own Seller Central pages, read by the seller.
 
-### For the office or Jack
+### For the office
 
 1. **The help hub's content call.** No Seller Central help page was read first-hand; every fact from one rests on the listing seat's 2026-10-14 read, an office capture, a forum quotation or a third party. Whether the content call (`POST …/help/hub/mons-api/GetHelpTopic`) or a browser read may ever be used for this pack is the office's to rule; the ids and what rests on each are listed under *Pages read*.
 2. **Roles outside the five.** Amazon Warehousing and Distribution would open AWD stock, inbound and replenishment (W38); Selling Partner Insights the Economics dataset if the correction holds (C40), Supply Sources and the seller-performance report (F16, F30); Direct-to-Consumer Shipping the External Fulfillment and seller-fulfilled returns reads (F29). Whether the pack names any of these as a role a seller may add, above all AWD, is the office's.
-3. **The Agent Policy.** From 2026-03-04 the Business Solutions Agreement carries an Agent Policy requiring AI agents to identify themselves, comply, and cease access on Amazon's request (Q4). Its text was not read; what it asks of cx working in a seller's box is for counsel through Jack.
+3. **The Agent Policy.** From 2026-03-04 the Business Solutions Agreement carries an Agent Policy requiring AI agents to identify themselves, comply, and cease access on Amazon's request (Q4). Its text was not read; what it asks of cx working in a seller's box is for counsel.
 4. **One fact, one home.** The moves proposed in `method/one-fact-one-home.md` (thirteen listing positions to this pack, four to the money playbook) are proposals for each owning package; the office decides when.
 5. **Reimbursement claims.** The claim workflow is the survey's `cx-reimbursement-claims`; this pack states only the unit movements and the dated rule (I21–I23). Whether that package is commissioned is the office's.
 6. **Researching, commingling and other office-side facts.** Whether Amazon announced the 30-to-60-day researching change (W15); what happened to units commingled before 2026-03-31 and whether the rule applies outside the US (W36); which date ends the legacy inventory feeds if any wording needs it (F8); whether the "corrected" Liquidations and Donations message (US only; Donations from 2025-10-30) is Amazon's, since Amazon's own threads still carry the 2025-08-22 text and the help pages VCFMKLPUTBXE7L5 and G201507460 are unread (S21).

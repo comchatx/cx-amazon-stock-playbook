@@ -13,7 +13,7 @@ const section = (from: string, to: string): string => README.slice(README.indexO
 const POSITIONS = section("## Positions the skills will take", "### The seat's own");
 const SEATS = section("### The seat's own", "## Where the files disagreed");
 
-/** Every position Jack passed, as `research/README.md` opens it: `- **<letter><n>.**` at the head of a list entry. */
+/** Every position passed, as `research/README.md` opens it: `- **<letter><n>.**` at the head of a list entry. */
 const positions = new Set([...POSITIONS.matchAll(/^- \*\*([WCORISFGTAQ]\d+)\.\*\*/gm)].map((match) => match[1]!));
 
 /** The seat's own lines: no source, so no skill rests on them; each with words that would restate its claim. */
@@ -44,7 +44,7 @@ const lines = markdown(join(ROOT, "skills")).flatMap((file) =>
     .map((line) => ({ file, line, ids: [...line.matchAll(GROUP)].flatMap((group) => group[1]!.match(ID) ?? []) })),
 );
 
-it("the research holds the 283 positions Jack passed, by letter, and ten lines of the seat's own that carry no id", () => {
+it("the research holds the 283 positions passed, by letter, and ten lines of the seat's own that carry no id", () => {
   const count = (letter: string) => [...positions].filter((id) => id.startsWith(letter)).length;
   expect(Object.fromEntries([..."WCORISFGTAQ"].map((letter) => [letter, count(letter)]))).toEqual({ W: 46, C: 44, O: 32, R: 34, I: 26, S: 30, F: 32, G: 25, T: 5, A: 5, Q: 4 });
   expect(positions.size).toBe(283);
