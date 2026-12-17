@@ -1,4 +1,4 @@
-/** The words Jack signed on 2026-11-11 for the Plugins page: the card's name and line, each template's and each skill's. */
+/** The words signed on 2026-11-11 for the Plugins page: the card's name and line, each template's and each skill's. */
 export const NAME = "Amazon Stock Playbook";
 export const LINE = { en: "Shows where your Amazon stock is, and when to restock.", zh: "看清亚马逊库存都在哪，算出何时补货、补多少。" } as const;
 export const SKILL_WORDS = {
